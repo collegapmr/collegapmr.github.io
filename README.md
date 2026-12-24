@@ -1,1 +1,5 @@
-# collegapmr.github.io
+# Collega
+
+Страницы приложения Collega: политика конфиденциальности, условия использования, удаление аккаунта.
+
+https://collegapmr.github.io
