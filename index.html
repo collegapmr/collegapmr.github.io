@@ -7,6 +7,6 @@
 <p>Не скачивается? Если страница открылась внутри Viber или Telegram, откройте её в Chrome.</p>
 <script>
 var a=document.querySelector('.get');
-fetch('version.json?'+Date.now()).then(function(r){return r.json()}).then(function(x){a.href='Collega.apk?'+x.build;document.getElementById('v').textContent='Версия 1.0.'+x.build+', для телефонов Android'}).catch(function(){}).then(function(){if(location.search==='?get')a.click()});
+fetch('version.json?'+Date.now()).then(function(r){return r.json()}).then(function(x){a.href='Collega.apk?'+x.build;document.getElementById('v').textContent='Версия 1.0.'+x.build+', для телефонов Android'}).catch(function(){});
 </script><nav><a href="privacy.html">Политика конфиденциальности</a><a href="terms.html">Условия использования</a><a href="delete.html">Удаление аккаунта и данных</a></nav><p>Связь: <a href="mailto:collegapmr@gmail.com">collegapmr@gmail.com</a></p>
 </main></body></html>
