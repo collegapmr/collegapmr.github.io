@@ -5,8 +5,9 @@
 <p class="d" id="v">Для телефонов Android</p>
 <ol><li>Нажмите «Скачать» и откройте загруженный файл.</li><li>Может потребоваться разрешить «Установку из неизвестных источников».</li><li>Телефон предупредит о неизвестном приложении: так бывает со всеми, что не из Google Play. Подтвердите установку.</li><li>Нажмите «Установить» и войдите по номеру телефона.</li></ol>
 <p>Не скачивается? Если страница открылась внутри Viber или Telegram, откройте её в Chrome.</p>
+<p>Установка идёт дольше 5 минут? Освободите на телефоне 500 МБ, перезагрузите его и установите ещё раз.</p>
 <script>
-var a=document.querySelector('.get');
-fetch('version.json?'+Date.now()).then(function(r){return r.json()}).then(function(x){a.href='Collega.apk?'+x.build;document.getElementById('v').textContent='Версия 1.0.'+x.build+', для телефонов Android'}).catch(function(){});
+var a=document.querySelector('.get'),m=/Android (\d+)/.exec(navigator.userAgent),old=m&&+m[1]<=9,file=old?'Collega-lite.apk':'Collega.apk';a.href=file;
+fetch('version.json?'+Date.now()).then(function(r){return r.json()}).then(function(x){a.href=file+'?'+x.build;document.getElementById('v').textContent='Версия 1.0.'+x.build+', для телефонов Android'}).catch(function(){});
 </script><nav><a href="privacy.html">Политика конфиденциальности</a><a href="terms.html">Условия использования</a><a href="delete.html">Удаление аккаунта и данных</a></nav><p>Связь: <a href="mailto:collegapmr@gmail.com">collegapmr@gmail.com</a></p>
 </main></body></html>
